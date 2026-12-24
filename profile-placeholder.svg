@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+<defs>
+  <radialGradient id="g"><stop offset="0" stop-color="#263746"/><stop offset="1" stop-color="#09121b"/></radialGradient>
+</defs>
+<rect width="500" height="500" fill="url(#g)"/>
+<circle cx="250" cy="190" r="88" fill="#ffbf1f"/>
+<circle cx="250" cy="190" r="78" fill="#17232e"/>
+<path d="M110 455c15-120 85-175 140-175s125 55 140 175" fill="#ffbf1f"/>
+<path d="M140 455c18-100 65-145 110-145s92 45 110 145" fill="#101820"/>
+<text x="250" y="485" text-anchor="middle" fill="#fff" font-family="Arial" font-size="22" font-weight="700">UPLOAD PROFILE PHOTO</text>
+</svg>
